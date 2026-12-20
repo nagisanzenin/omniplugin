@@ -78,4 +78,4 @@ This is distilled from **one plugin shipping nine platforms** (plus a researched
 
 ---
 
-<sub>MIT · Built by extracting what shipping actually taught, so the next plugin starts from rules instead of re-earning them.</sub>
+<sub>MITNC-1.0 · Built by extracting what shipping actually taught, so the next plugin starts from rules instead of re-earning them.</sub>
